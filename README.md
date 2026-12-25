@@ -16,7 +16,11 @@ HadisBuild is a Unity-based Windows desktop application build. This repository p
 
 ## Availability
 
-The compiled Windows build is retained separately and is not publicly distributed from this repository. To discuss access to the application, contact the project owner. The executable, application data and runtime libraries must remain together for a Windows deployment.
+**[Download the Windows Build folder (Google Drive)](https://drive.google.com/drive/folders/1NmECgIC0rPBJ7E1MJhe53acStrdcJlgM)** — shared with anyone who has the link.
+
+**[View the live portfolio website](https://abdulhadi-bscs.github.io/hadisbuild-unity-project/)**
+
+The build is hosted on Drive because of its large packaged assets. Download the complete Build folder, extract it if archived, and retain the executable, application data and runtime libraries together. Launch the executable only if you trust the source.
 
 The application has not been run or benchmarked as part of preparing this portfolio page. It is not a web application and cannot be played directly on GitHub Pages.
 
